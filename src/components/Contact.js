@@ -9,7 +9,7 @@ const Contact = () => {
           Feel free to reach out via email or connect with me on LinkedIn/GitHub.
         </p>
         <a href="mailto:your.email@example.com" className="glossy-btn mt-2 inline-block">
-          your.email@example.com
+          deekshipkss@gmail.com
         </a>
       </div>
     </section>
